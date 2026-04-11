@@ -1,0 +1,50 @@
+{
+  "name": "xc-task-optimizer",
+  "version": "0.1.0",
+  "description": "Simple free-flight task course optimizer algorithm",
+  "keywords": [
+    "paragliding",
+    "hang-gliding",
+    "free-flight",
+    "XC task",
+    "optimizer",
+    "geodesy",
+    "utm"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "vitest run",
+    "example": "tsx examples/basic.ts",
+    "check": "npm run build && npm run test"
+  },
+  "dependencies": {
+    "geographiclib-geodesic": "^2.2.0",
+    "proj4": "^2.19.10"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  }
+}

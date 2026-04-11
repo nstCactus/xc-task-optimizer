@@ -1,0 +1,141 @@
+{
+  "earthModel": "WGS84",
+  "goal": {
+    "deadline": "00:00:00Z",
+    "type": "CYLINDER"
+  },
+  "sss": {
+    "direction": "EXIT",
+    "timeGates": [
+      "10:00:00Z"
+    ],
+    "type": "ELAPSED-TIME"
+  },
+  "taskType": "CLASSIC",
+  "turnpoints": [
+    {
+      "radius": 100,
+      "type": "TAKEOFF",
+      "waypoint": {
+        "altSmoothed": 0,
+        "description": "",
+        "lat": 45.94921875,
+        "lon": 6.739577293395996,
+        "name": "PJ"
+      }
+    },
+    {
+      "radius": 300,
+      "type": "SSS",
+      "waypoint": {
+        "altSmoothed": 0,
+        "description": "",
+        "lat": 45.93001937866211,
+        "lon": 6.674015045166016,
+        "name": "PIGEON"
+      }
+    },
+    {
+      "radius": 400,
+      "waypoint": {
+        "altSmoothed": 0,
+        "description": "",
+        "lat": 45.92865753173828,
+        "lon": 6.725636005401611,
+        "name": "CHEDDE"
+      }
+    },
+    {
+      "radius": 400,
+      "waypoint": {
+        "altSmoothed": 0,
+        "description": "",
+        "lat": 45.94485855102539,
+        "lon": 6.681768417358398,
+        "name": "DECO VARAN"
+      }
+    },
+    {
+      "radius": 400,
+      "waypoint": {
+        "altSmoothed": 0,
+        "description": "",
+        "lat": 45.91842269897461,
+        "lon": 6.661765098571777,
+        "name": "LAC PASSY"
+      }
+    },
+    {
+      "radius": 400,
+      "waypoint": {
+        "altSmoothed": 0,
+        "description": "",
+        "lat": 45.92865753173828,
+        "lon": 6.725636005401611,
+        "name": "CHEDDE"
+      }
+    },
+    {
+      "radius": 1000,
+      "waypoint": {
+        "altSmoothed": 0,
+        "description": "",
+        "lat": 45.957855224609375,
+        "lon": 6.682937145233154,
+        "name": "AIG VARAN"
+      }
+    },
+    {
+      "radius": 400,
+      "waypoint": {
+        "altSmoothed": 0,
+        "description": "",
+        "lat": 45.885169982910156,
+        "lon": 6.658808708190918,
+        "name": "PRINCESSE"
+      }
+    },
+    {
+      "radius": 400,
+      "waypoint": {
+        "altSmoothed": 0,
+        "description": "",
+        "lat": 45.939701080322266,
+        "lon": 6.708419322967529,
+        "name": "PLATEAU"
+      }
+    },
+    {
+      "radius": 2800,
+      "waypoint": {
+        "altSmoothed": 879,
+        "description": "P42                                     ",
+        "lat": 45.893667,
+        "lon": 6.6975,
+        "name": "P42           "
+      }
+    },
+    {
+      "radius": 800,
+      "type": "ESS",
+      "waypoint": {
+        "altSmoothed": 0,
+        "description": "",
+        "lat": 45.92865753173828,
+        "lon": 6.725636005401611,
+        "name": "CHEDDE"
+      }
+    },
+    {
+      "radius": 200,
+      "waypoint": {
+        "altSmoothed": 0,
+        "description": "",
+        "lat": 45.92865753173828,
+        "lon": 6.725636005401611,
+        "name": "CHEDDE"
+      }
+    }
+  ],
+  "version": 1
+}
